@@ -1,9 +1,9 @@
 module.exports = {
 	cmdPerPage: 10, //- Number of commands per page of help command
 	adminId: "UserId", //- Replace UserId with the Discord ID of the admin of the bot
-	token: process.env.token || "", //- Bot's Token
-	clientId: process.env.clientId || "", //- ID of the bot
-	clientSecret: process.env.clientSecret || "", //- Client Secret of the bot
+	token: process.env.token || "MTQ3NjU0MTk4ODA4MDg0OTA1MA.GDeYvY.RwCjH8Q_YmzDkcMc-ZvUy1s4ZfavNsAvC3Zqxo", //- Bot's Token
+	clientId: process.env.clientId || "1476541988080849050", //- ID of the bot
+	clientSecret: process.env.clientSecret || "0g2PHBIC81o6XuNTpAwosrszrXfxJeIg", //- Client Secret of the bot
 	port: 4200, //- Port of the API and Dashboard
 	scopes: ["identify", "guilds", "applications.commands"], //- Discord OAuth2 Scopes
 	serverDeafen: true, //- If you want bot to stay deafened
